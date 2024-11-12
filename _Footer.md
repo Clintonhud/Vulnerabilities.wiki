@@ -1,0 +1,1 @@
+This catalog presents a set of vulnerabilities based on evidence and prospected in the context of a master's thesis. The work is available at: [Dissertation in Progress]
