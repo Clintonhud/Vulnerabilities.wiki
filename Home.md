@@ -4,6 +4,6 @@ This catalog aims to provide a better understanding of the various security vuln
 
 The catalog classifies the vulnerabilities into specific categories, namely **Application**, **Device**, **Network**, and **Peopleware**. It provides information on each category and possible recommendations for mitigating each vulnerability identified within this data set.
 
-The **categories with their respective vulnerabilities** can be found [by clicking here](https://github.com/Clintonhud/Vulnerabilidades/wiki/1.-Categoria-de-Vulnerabilidades) or accessed via the menu on the side.
+The **categories with their respective vulnerabilities** can be found [by clicking here](https://github.com/Clintonhud/Vulnerabilities/wiki/1.-Vulnerability-Category) or accessed via the menu on the side.
 
-If you are interested in accessing the **general list of vulnerabilities**, you can find it [by clicking here](https://github.com/Clintonhud/Vulnerabilidades/wiki/3.-Lista-de-Vulnerabilidades) or via the side menu.
+If you are interested in accessing the **general list of vulnerabilities**, you can find it [by clicking here](https://github.com/Clintonhud/Vulnerabilities/wiki/3.-List-of-vulnerabilities) or via the side menu.
