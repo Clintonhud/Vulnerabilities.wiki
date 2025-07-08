@@ -1,1 +1,1 @@
-This catalog presents a set of vulnerabilities based on evidence and prospected in the context of a master's thesis. The work is available at: [Dissertation in Progress]
+This catalog presents a set of vulnerabilities based on evidence and prospected in the context of a master's thesis. The work is available at: https://www.cos.ufrj.br/index.php/pt-BR/publicacoes-pesquisa/details/15/3218
